@@ -28,9 +28,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Migrated `AdminOnlyMenuItem` from legacy
   `classname="icon icon-collapse-down"` to `icon_name="collapse-down"`,
   matching Wagtail's documented MenuItem icon API
-- Dropped obsolete `setup.cfg` (`bdist_wheel universal=1` is a Python 2/3
-  legacy marker; `description-file` is superseded by
-  `long_description_content_type` in `setup.py`)
 
 ## 0.4.0
 
