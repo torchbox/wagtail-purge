@@ -7,9 +7,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
-- Support for Wagtail 6.3 and above
-- Support for Django 4.2 and above
-- Support for Python 3.10 and above
+### Added
+
+- Support for Wagtail 7.0–7.4 (including 7.0 LTS and 7.4 LTS)
+- Support for Django 6.0
+- Support for Python 3.13 and 3.14
+
+### Removed
+
+- Support for Wagtail 6.x (6.3 LTS reached end of life on 2026-05-01)
+- Support for Django 5.0 (no supported Wagtail version pairs with it)
+- Deprecated `{% include "wagtailadmin/pages/_editor_js.html" %}` from the
+  admin template; this partial is scheduled for removal in Wagtail 8.0 and
+  the package has no editor JS to inject
+
+### Changed
+
+- Minimum Wagtail bumped to 7.0
+- Declared `python_requires = ">=3.10"`
+- Dropped obsolete `setup.cfg` (`bdist_wheel universal=1` is a Python 2/3
+  legacy marker; `description-file` is superseded by
+  `long_description_content_type` in `setup.py`)
 
 ## 0.4.0
 
