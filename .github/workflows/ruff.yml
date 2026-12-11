@@ -42,4 +42,5 @@ jobs:
       - run: python -Im pip install --user ruff==0.17.6
 
       - name: Run ruff
+        working-directory: ./src
         run: ruff check --output-format=github wagtail_purge
