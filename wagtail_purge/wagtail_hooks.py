@@ -1,9 +1,9 @@
-from django.urls import include, reverse, path
+from django.urls import include, path, reverse
+from wagtail import hooks
 from wagtail.admin.menu import AdminOnlyMenuItem
 
-from wagtail import hooks
-    
 from . import admin_urls
+
 
 @hooks.register("register_admin_urls")
 def register_admin_urls():
