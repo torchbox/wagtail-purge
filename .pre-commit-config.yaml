@@ -1,0 +1,27 @@
+ci:
+  autofix_prs: false
+
+default_language_version:
+  python: python3.14
+
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-added-large-files
+      - id: check-case-conflict
+      - id: check-json
+      - id: check-merge-conflict
+      - id: check-symlinks
+      - id: check-toml
+      - id: check-yaml
+        args: ["--unsafe"]
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    # keep in sync with .github/workflows/ruff.yml
+    rev: 'v0.17.6'
+    hooks:
+      - id: ruff-check
+        args: [ --fix ]
+      - id: ruff-format
