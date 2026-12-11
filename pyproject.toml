@@ -25,6 +25,7 @@ classifiers = [
     "Framework :: Django :: 6.0",
     "Framework :: Wagtail",
     "Framework :: Wagtail :: 7",
+    "Typing :: Typed",
     "Intended Audience :: Developers",
     "Environment :: Web Environment",
     "Operating System :: OS Independent",
