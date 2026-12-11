@@ -10,8 +10,8 @@ A simple admin UI for removing individual pages from your CDN's cache. Assumes t
 
 ## Compatibility
 
-- Wagtail 7.0 and above
-- Django 4.2 and above
-- Python 3.10 and above
+- Wagtail 7.4 and above
+- Django 5.2 and above
+- Python 3.12 and above
 
 ![wagtail-purge screenshot](https://raw.githubusercontent.com/tomdyson/wagtail-purge/main/wagtail-purge.png)
