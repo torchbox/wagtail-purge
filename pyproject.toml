@@ -38,6 +38,12 @@ dependencies = [
     "Wagtail>=7.4",
 ]
 
+[project.optional-dependencies]
+testing = [
+    "dj-database-url>=3.0,<4",
+    "coverage>=7.10,<8.0",
+]
+
 [project.urls]
 Source = "https://github.com/torchbox/wagtail-purge"
 Changelog = "https://github.com/torchbox/wagtail-purge/blob/main/CHANGELOG.md"

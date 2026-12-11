@@ -69,3 +69,16 @@ $ prek install
 # Optional, run all checks once for this, then the checks will run only on the changed files
 $ prek run --all-files
 ```
+
+### How to run tests
+
+Now you can run tests as shown below:
+
+```sh
+tox
+```
+
+or, you can run them for a specific environment `tox -e python3.12-django5.2-wagtail7.4` or specific test
+`tox -e python3.14-django6.0-wagtail7.4 -- tests.test_views.WagtailPurgeTestCase.test_menu_item__superuser`
+
+To run the test app interactively, use `tox -e interactive`, visit `http://127.0.0.1:8020/admin/` and log in with `admin`/`changeme`.
